@@ -91,6 +91,14 @@ Config files are split into sections with `# ─── Section ───` (`-- �
 
 ## Keybinds
 
+Modifier keys on the Mac keyboard:
+
+| Name in this README | Key         | Also written as      | Notes                                                                                             |
+| ------------------- | ----------- | -------------------- | ------------------------------------------------------------------------------------------------- |
+| `Ctrl`              | `⌃` Control | `^`, `C-`            | `^A` is `Ctrl-A`, and `<C-s>` in Neovim is `Ctrl-S`                                               |
+| `Alt`               | `⌥` Option  | `Option`, `M-`, `A-` | Ghostty sends Option as Alt (`macos-option-as-alt`, see [ghostty](#ghostty)). tmux and zsh use it |
+| `Cmd`               | `⌘` Command | `Super`, `D-`        | Handled by macOS and Ghostty, never reaches tmux or Neovim, so no keybind here uses it            |
+
 ### ghostty
 
 | Key                 | Action                                                            |
@@ -197,7 +205,7 @@ In a file picker:
 | `Alt-h`             | Toggle hidden files                                            |
 | `Alt-f`             | Toggle following symlinks                                      |
 
-`Alt` is `Option` on the Mac (see [ghostty](#ghostty)). `Tab` marks an entry.
+`Tab` marks an entry.
 
 **Buffers and tabs**
 
