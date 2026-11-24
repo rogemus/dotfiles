@@ -40,6 +40,12 @@
   pager = delta
 	hooksPath = ~/.config/git/hooks
 
+# ─── Pager per command ─────────────────────────────────────────────
+[pager]
+  diff = delta --tui
+  show = delta --tui
+  log = delta --tui
+
 [interactive]
   diffFilter = delta --color-only
 
@@ -74,8 +80,8 @@
 
 # ─── Merge ─────────────────────────────────────────────────────────
 [merge]
-  conflictstyle = diff3
-	tool = nvimdiff3
+	conflictstyle = zdiff3
+	tool = nvimdiff
 
 # ─── Pull ──────────────────────────────────────────────────────────
 [pull]
@@ -91,3 +97,7 @@
 # ─── User (machine-specific, gitignored) ───────────────────────────
 [include]
   path = ~/.gitconfig-user
+#
+# ─── Mergetool ─────────────────────────────────────────────────────
+[mergetool]
+	keepBackup = false
