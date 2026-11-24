@@ -54,4 +54,4 @@ alias txu="tmxu"
 alias tx="tmux"
 
 # ─── AI ────────────────────────────────────────────────────────────
-alias ai="claude"
+alias ai='claude --name "$(basename "$PWD")"'
