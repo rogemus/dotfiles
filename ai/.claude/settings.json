@@ -20,7 +20,7 @@
     "ralph-loop@claude-plugins-official": false,
     "security-guidance@claude-plugins-official": false
   },
-  "outputStyle": "Concise",
+  "outputStyle": "Be Brief",
   "effortLevel": "medium",
   "promptSuggestionEnabled": false,
   "awaySummaryEnabled": false,
