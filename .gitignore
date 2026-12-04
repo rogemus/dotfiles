@@ -13,3 +13,9 @@ rectangle
 tmux-sessions.json
 undodir
 .gitconfig-user
+ai/.claude/**/devrel-*
+ai/.claude/**/dt-*
+ai/.claude/**/sre-*
+ai/.claude/**/junoctl
+ai/.claude/**/hub-*
+ai/.claude/skills/synced

@@ -41,6 +41,7 @@ packages=(
   nvm
   opencode
   ripgrep
+  rtk
   stow
   terraform
   tmux

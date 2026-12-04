@@ -28,14 +28,14 @@ cleanup_dotfiles() {
 }
 
 stow_dotfiles() {
-  local dotfiles="nvim zsh git lazygit tmux ghostty lazydocker"
+  local dotfiles="nvim zsh git lazygit tmux ghostty lazydocker ai"
   local dirPath=$(pwd)
   # info "Stowing: $dotfiles"
   stow --verbose 1 --target ~/ $dotfiles
 }
 
 unstow_dotfiles() {
-  local dotfiles="nvim zsh git lazygit tmux ghostty lazydocker"
+  local dotfiles="nvim zsh git lazygit tmux ghostty lazydocker ai"
   stow --delete --verbose 1 --target ~/ $dotfiles
 }
 
