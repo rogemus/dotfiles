@@ -19,3 +19,4 @@ ai/.claude/**/sre-*
 ai/.claude/**/junoctl
 ai/.claude/**/hub-*
 ai/.claude/skills/synced
+ai/.claude/skills/.trash/
