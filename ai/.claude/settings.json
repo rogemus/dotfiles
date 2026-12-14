@@ -7,7 +7,7 @@
     "ralph-loop@claude-plugins-official": false,
     "security-guidance@claude-plugins-official": false
   },
-  "outputStyle": "Be Brief",
+  "outputStyle": "Toster",
   "effortLevel": "medium",
   "modelSettings": {
     "claude-sonnet-5": {
