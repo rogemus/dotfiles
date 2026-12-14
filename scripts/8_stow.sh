@@ -31,11 +31,13 @@ stow_dotfiles() {
   local dotfiles="nvim zsh git lazygit tmux ghostty lazydocker ai"
   local dirPath=$(pwd)
   # info "Stowing: $dotfiles"
+  # stow reads ~/.stow-global-ignore at startup, so link it in its own run first
+  stow --verbose 1 --target ~/ stow
   stow --verbose 1 --target ~/ $dotfiles
 }
 
 unstow_dotfiles() {
-  local dotfiles="nvim zsh git lazygit tmux ghostty lazydocker ai"
+  local dotfiles="nvim zsh git lazygit tmux ghostty lazydocker ai stow"
   stow --delete --verbose 1 --target ~/ $dotfiles
 }
 

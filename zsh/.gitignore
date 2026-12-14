@@ -1,0 +1,6 @@
+.zsh_history
+.zcompdump
+.zsh_sessions
+.config/zsh/plugins
+.workrc
+.personalrc

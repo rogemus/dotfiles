@@ -1,5 +1,5 @@
 {
-  "model": "claude-sonnet-5",
+  "model": "sonnet",
   "hooks": {
     "PreToolUse": [
       {
@@ -22,13 +22,13 @@
   },
   "outputStyle": "Be Brief",
   "effortLevel": "medium",
-  "promptSuggestionEnabled": false,
-  "awaySummaryEnabled": false,
-  "tui": "fullscreen",
-  "theme": "dark-daltonized",
   "modelSettings": {
     "claude-sonnet-5": {
       "effortLevel": "low"
     }
-  }
+  },
+  "promptSuggestionEnabled": false,
+  "awaySummaryEnabled": false,
+  "tui": "fullscreen",
+  "theme": "dark-daltonized"
 }
