@@ -1,18 +1,5 @@
 {
   "model": "sonnet",
-  "hooks": {
-    "PreToolUse": [
-      {
-        "matcher": "Bash",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "rtk hook claude"
-          }
-        ]
-      }
-    ]
-  },
   "enabledPlugins": {
     "dt-security-review@qsp-ai-knowledgebase": true,
     "explanatory-output-style@claude-plugins-official": false,
