@@ -18,6 +18,7 @@ cleanup_dotfiles() {
     "~/.config/alacritty"
     "~/.config/ghostty"
     "~/.config/lazydocker"
+    "~/.config/tmxu"
   )
 
   # info "Removing existing config files"
@@ -28,7 +29,7 @@ cleanup_dotfiles() {
 }
 
 stow_dotfiles() {
-  local dotfiles="nvim zsh git lazygit tmux ghostty lazydocker ai"
+  local dotfiles="nvim zsh git lazygit tmux ghostty lazydocker tmxu ai"
   local dirPath=$(pwd)
   # info "Stowing: $dotfiles"
   # stow reads ~/.stow-global-ignore at startup, so link it in its own run first
@@ -37,7 +38,7 @@ stow_dotfiles() {
 }
 
 unstow_dotfiles() {
-  local dotfiles="nvim zsh git lazygit tmux ghostty lazydocker ai stow"
+  local dotfiles="nvim zsh git lazygit tmux ghostty lazydocker tmxu ai stow"
   stow --delete --verbose 1 --target ~/ $dotfiles
 }
 

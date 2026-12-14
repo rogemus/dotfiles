@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "sessions": [
+    {
+      "session_name": "",
+      "session_windows": [
+        {
+          "window_name": "editor",
+          "window_index": 1,
+          "window_panes": [{ "pane_index": 1, "pane_path": "" }]
+        },
+        {
+          "window_name": "dev:scripts",
+          "window_index": 2,
+          "window_panes": [{ "pane_index": 1, "pane_path": "" }]
+        },
+        {
+          "window_name": "lzg",
+          "window_index": 3,
+          "window_panes": [{ "pane_index": 1, "pane_path": "" }]
+        },
+        {
+          "window_name": "ai",
+          "window_index": 4,
+          "window_panes": [{ "pane_index": 1, "pane_path": "" }]
+        }
+      ]
+    }
+  ]
+}
+
