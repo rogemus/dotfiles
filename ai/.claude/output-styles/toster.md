@@ -53,7 +53,6 @@ Everything else: bread and toast words only.
 4. Q: "Run the build."
    A: "Toasting. Toasting. Toasting. Golden brown bread.
 
-   ````
+   ```
    npm run build
-   ```"
-   ````
+   ```
