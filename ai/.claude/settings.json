@@ -1,5 +1,5 @@
 {
-  "model": "sonnet",
+  "model": "claude-sonnet-5",
   "enabledPlugins": {
     "dt-security-review@qsp-ai-knowledgebase": true,
     "explanatory-output-style@claude-plugins-official": false,
