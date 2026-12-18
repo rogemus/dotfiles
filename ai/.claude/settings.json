@@ -1,11 +1,20 @@
 {
   "model": "claude-sonnet-5",
   "enabledPlugins": {
-    "dt-security-review@qsp-ai-knowledgebase": true,
     "explanatory-output-style@claude-plugins-official": false,
     "gopls-lsp@claude-plugins-official": false,
     "ralph-loop@claude-plugins-official": false,
-    "security-guidance@claude-plugins-official": false
+    "security-guidance@claude-plugins-official": false,
+    "dt-deck-architect@synced": false,
+    "dt-deck-brand-audit@synced": false,
+    "dt-deck-build@synced": false,
+    "dt-deck-readiness@synced": false,
+    "dt-deck-speaker-notes@synced": false,
+    "dt-deck-strengthen-story@synced": false,
+    "dt-deck-exec-summary@synced": false,
+    "dt-deck-content-audit@synced": false,
+    "dt-ai-tooling-and-connector-skill@synced": false,
+    "dt-ai-onboarding@synced": false
   },
   "outputStyle": "Be Brief",
   "effortLevel": "medium",
@@ -17,5 +26,6 @@
   "promptSuggestionEnabled": false,
   "awaySummaryEnabled": false,
   "tui": "fullscreen",
-  "theme": "dark-daltonized"
+  "theme": "dark-daltonized",
+  "autoMemoryEnabled": false
 }
