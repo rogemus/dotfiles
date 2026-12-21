@@ -26,6 +26,6 @@
   "promptSuggestionEnabled": false,
   "awaySummaryEnabled": false,
   "tui": "fullscreen",
-  "theme": "dark-daltonized",
-  "autoMemoryEnabled": false
+  "autoMemoryEnabled": false,
+  "theme": "dark-daltonized"
 }
